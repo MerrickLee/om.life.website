@@ -1,36 +1,17 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# om.life Wellness Spa Website
 
-## Getting Started
+## About This Project
+om.life is Jersey City's modern recovery spa, offering float therapy, infrared sauna, cold plunge, massage, and breathwork to help reset the nervous system. This repository contains the Next.js 15 rewrite of the om.life website prototype, originally designed in HTML/CSS. The site is built prioritizing performance and flexibility, and is ready to be hosted on Vercel.
 
-First, run the development server:
+## Current Development Status
+- **Next.js Migration**: The monolithic HTML/CSS prototype has been fully migrated to the Next.js App Router.
+- **Componentization**: The UI is divided into modular, reusable React components (`Navbar`, `Hero`, `Services`, `Footer`, etc.).
+- **Interactivity**: Client-side interactivity (such as the tabs in the Services section and the mobile navigation drawer) has been successfully implemented using React state.
+- **Styling**: Standardized on Vanilla CSS using the provided brand tokens, gradients, and layouts. The typography leverages `next/font/google` for optimized loading of the Jost and Mulish fonts.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Next Steps / To-Do
+- [ ] **Dynamic Content**: Replace the hardcoded Google Reviews with an actual API integration (or static fetching during build) to show live guest stories.
+- [ ] **Deploy to Vercel**: Connect this GitHub repository to a Vercel project for live hosting.
+- [ ] **Routing / Multiple Pages**: Expand the single-page prototype into multiple pages (e.g., individual service pages, memberships page) to complete the site hierarchy.
+- [ ] **SEO & Metadata Validation**: Finalize the metadata and schema (JSON-LD) for production SEO. 
+- [ ] **Analytics & Tracking**: Integrate Google Analytics, Meta Pixel, or any desired conversion tracking.
