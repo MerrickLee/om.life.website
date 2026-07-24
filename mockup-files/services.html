@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wellness Services in Jersey City | om.life</title>
+<meta name="description" content="Explore ten modern recovery and holistic therapies at om.life in Jersey City — floating, contrast therapy, bodywork, breathwork and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Mulish:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --plum:#653372; --plum-deep:#4A2557; --midnight:#0E2136; --royal:#1F3F7C;
+  --lilac:#CBB9DD; --gold:#D9A24A; --gold-deep:#B7822F;
+  --paper:#F7F5FA; --paper-2:#EFECF5; --ink:#221A33;
+  --line:rgba(34,26,51,.14); --line-light:rgba(247,245,250,.2);
+  --grad-brand:linear-gradient(165deg,var(--plum) 0%,var(--plum-deep) 30%,var(--midnight) 62%,var(--royal) 100%);
+  --grad-brand-soft:linear-gradient(150deg,#5B2F68,#142A4B 70%,#1E3D77);
+  --display:'Jost','Futura','Century Gothic',sans-serif;
+  --body:'Mulish','Avenir Next','Avenir',sans-serif;
+  --max:1180px; --pad:clamp(20px,4vw,48px); --radius:14px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);font-size:16.5px;line-height:1.68;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.eyebrow{font-family:var(--display);font-size:12.5px;letter-spacing:.3em;text-transform:uppercase;font-weight:500;color:var(--plum);margin-bottom:16px}
+h1,h2,h3{font-family:var(--display);font-weight:300;line-height:1.16;letter-spacing:.09em;text-transform:uppercase}
+h1{font-size:clamp(28px,4.2vw,48px)}
+h2{font-size:clamp(24px,3.4vw,38px)}
+h3{font-size:clamp(16px,1.9vw,19px);letter-spacing:.12em}
+.section{padding:clamp(56px,8vw,96px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 32px;border-radius:999px;border:0;cursor:pointer;font-family:var(--display);font-size:13.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;transition:.25s}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn-gold{background:var(--gold);color:#241A0C}
+.btn-gold:hover{background:var(--gold-deep);color:#fff;transform:translateY(-2px);box-shadow:0 10px 26px rgba(183,130,47,.35)}
+.btn-ghost{background:transparent;color:var(--paper);border:1px solid var(--line-light)}
+.btn-ghost:hover{background:rgba(247,245,250,.1)}
+.btn-outline{background:transparent;color:var(--plum);border:1px solid var(--plum)}
+.btn-outline:hover{background:var(--plum);color:#fff}
+
+/* ===== TOP BAR / NAV ===== */
+.topbar{background:var(--midnight);color:var(--lilac);font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-align:center;padding:10px var(--pad)}
+.topbar strong{color:#fff;font-weight:700}
+header.nav{position:sticky;top:0;z-index:80;background:rgba(247,245,250,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:var(--max);margin:0 auto;padding:0 var(--pad);display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{font-family:var(--display);font-weight:400;font-size:25px;letter-spacing:.14em;text-decoration:none;text-transform:lowercase}
+.logo span{color:var(--plum)}
+nav.links{display:flex;gap:6px}
+.nav-item{position:relative}
+.nav-item > a, .nav-item > button{
+  font-family:var(--display);background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:6px;
+  text-decoration:none;font-size:13px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);
+  padding:26px 14px;border-bottom:2px solid transparent;transition:border-color .2s;
+}
+.nav-item:hover > a, .nav-item:hover > button, .nav-item:focus-within > button{border-color:var(--gold)}
+.dropdown{
+  position:absolute;top:100%;left:0;min-width:260px;background:#fff;
+  border:1px solid var(--line);border-radius:0 0 var(--radius) var(--radius);
+  box-shadow:0 20px 40px rgba(34,26,51,.14);padding:10px 0;
+  opacity:0;visibility:hidden;transform:translateY(8px);transition:.25s;
+}
+.nav-item:hover .dropdown, .nav-item:focus-within .dropdown{opacity:1;visibility:visible;transform:none}
+.dropdown a{display:block;padding:10px 22px;text-decoration:none;font-size:14px;transition:.2s}
+.dropdown a:hover{background:var(--paper-2);color:var(--plum);padding-left:26px}
+.nav-cta{display:flex;align-items:center;gap:18px}
+.nav-phone{font-size:14px;font-weight:700;text-decoration:none;color:var(--plum)}
+.btn-nav{padding:12px 24px;font-size:12px}
+.hamburger{display:none;background:none;border:0;cursor:pointer;padding:8px}
+.hamburger span{display:block;width:25px;height:2px;background:var(--ink);margin:6px 0;border-radius:2px}
+
+/* ===== MOBILE DRAWER (Lume-style, with close button) ===== */
+.drawer{position:fixed;inset:0;z-index:90;background:var(--grad-brand);color:var(--paper);transform:translateX(100%);transition:transform .45s cubic-bezier(.77,0,.18,1);overflow-y:auto;display:flex;flex-direction:column;padding:24px var(--pad) 40px}
+.drawer.open{transform:translateX(0)}
+.d-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+.d-logo{font-family:var(--display);font-size:24px;letter-spacing:.14em;color:#fff;text-decoration:none}
+.d-logo span{color:var(--gold)}
+.d-close{
+  display:flex;align-items:center;gap:9px;background:rgba(247,245,250,.1);
+  border:1px solid var(--line-light);border-radius:999px;cursor:pointer;
+  color:#fff;font-family:var(--display);font-size:12px;font-weight:500;
+  letter-spacing:.2em;text-transform:uppercase;padding:11px 20px;transition:.25s;
+}
+.d-close:hover{background:rgba(247,245,250,.2)}
+.d-close .x{font-size:16px;line-height:1}
+.d-item{border-bottom:1px solid var(--line-light)}
+.d-link,.d-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;font-family:var(--display);font-size:16px;font-weight:400;letter-spacing:.18em;text-transform:uppercase;color:var(--paper);text-decoration:none;background:none;border:0;cursor:pointer;padding:18px 2px;text-align:left}
+.d-toggle .chev{transition:transform .3s;font-size:13px;color:var(--lilac)}
+.d-item.expanded .d-toggle .chev{transform:rotate(180deg)}
+.d-sub{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.d-item.expanded .d-sub{max-height:700px}
+.d-sub a{display:block;padding:11px 2px 11px 18px;text-decoration:none;font-size:15px;text-transform:none;letter-spacing:.02em;color:var(--lilac);border-left:1px solid var(--line-light);margin-left:4px}
+.d-sub a:hover{color:#fff}
+.d-contact{margin-top:32px;display:flex;flex-direction:column;gap:9px;font-size:15px;color:var(--lilac)}
+.d-contact a{color:#fff;text-decoration:none;font-weight:700}
+.d-book{margin-top:26px}
+.d-social{display:flex;gap:22px;margin-top:28px;font-family:var(--display);font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.d-social a{text-decoration:none;color:var(--lilac)}
+.d-social a:hover{color:#fff}
+body.drawer-open{overflow:hidden}
+
+/* ===== SHARED PAGE PIECES ===== */
+.page{display:none}
+.page.active{display:block;animation:pageIn .45s ease}
+@keyframes pageIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.page-hero{background:radial-gradient(900px 500px at 80% 10%,rgba(101,51,114,.5),transparent 60%),var(--grad-brand);color:var(--paper);padding:clamp(60px,8vw,100px) 0}
+.page-hero .eyebrow{color:var(--lilac)}
+.page-hero p.lede{font-size:clamp(16px,1.5vw,18.5px);color:rgba(247,245,250,.85);max-width:60ch;font-weight:300;margin-top:18px}
+.crumb{font-family:var(--display);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--lilac);margin-bottom:20px}
+.crumb a{text-decoration:none;color:var(--lilac)}
+.crumb a:hover{color:#fff}
+.band{background:var(--grad-brand-soft);color:var(--paper)}
+.band-inner{max-width:var(--max);margin:0 auto;padding:clamp(46px,6vw,66px) var(--pad);display:grid;grid-template-columns:1.3fr .7fr;gap:44px;align-items:center}
+.band h2{margin-bottom:14px}
+.band p{color:rgba(247,245,250,.8);font-weight:300;max-width:56ch}
+.band .eyebrow{color:var(--lilac)}
+.band-right{text-align:right}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(34,26,51,.14)}
+.card-img{aspect-ratio:4/2.6;position:relative;background:linear-gradient(140deg,var(--plum),var(--midnight) 80%);display:flex;align-items:flex-end;padding:16px}
+.card-img.v2{background:linear-gradient(140deg,#54406E,var(--royal) 85%)}
+.card-img.v3{background:linear-gradient(155deg,#3C2C5A,var(--midnight))}
+.card-img .ph{font-family:var(--display);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:rgba(247,245,250,.55)}
+.card-img::before{content:"";position:absolute;inset:0;background:radial-gradient(300px 160px at 75% 25%,rgba(217,162,74,.24),transparent 70%)}
+.card-body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card-body h3{font-size:16px}
+.card-body p{font-size:14.5px;color:rgba(34,26,51,.72);flex:1}
+.card-link{font-family:var(--display);font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);display:inline-flex;gap:8px;margin-top:6px;transition:gap .25s}
+.card:hover .card-link{gap:13px}
+.prose{max-width:70ch}
+.prose p{margin-bottom:18px;color:rgba(34,26,51,.82)}
+.prose h2{margin:36px 0 16px}
+.prose h3{margin:28px 0 12px}
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.img-panel{border-radius:var(--radius);min-height:340px;background:radial-gradient(300px 200px at 70% 25%,rgba(217,162,74,.2),transparent 70%),var(--grad-brand-soft);display:flex;align-items:center;justify-content:center;color:var(--lilac);font-family:var(--display);font-size:11px;letter-spacing:.24em;text-transform:uppercase;text-align:center;padding:20px}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.benefit{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;border-top:3px solid var(--plum)}
+.benefit:nth-child(2n){border-top-color:var(--royal)}
+.benefit:nth-child(3n){border-top-color:var(--gold)}
+.benefit h3{font-size:14.5px;margin-bottom:8px}
+.benefit p{font-size:14px;color:rgba(34,26,51,.72)}
+/* price rows */
+.price-cat{margin-top:44px}
+.price-cat h2{font-size:clamp(18px,2.2vw,24px);padding-bottom:14px;border-bottom:2px solid var(--plum);display:flex;justify-content:space-between;align-items:baseline}
+.price-cat h2 a{font-family:var(--display);font-size:11.5px;letter-spacing:.2em;color:var(--gold-deep);text-decoration:none}
+.price-row{display:flex;justify-content:space-between;gap:20px;padding:16px 4px;border-bottom:1px solid var(--line);font-size:15px}
+.price-row .p-name{font-weight:600}
+.price-row .p-note{color:rgba(34,26,51,.6);font-weight:400;font-size:13.5px;display:block}
+.price-row .p-amt{font-family:var(--display);font-size:17px;letter-spacing:.06em;white-space:nowrap}
+/* membership cards */
+.mem-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:44px}
+.mem{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;display:flex;flex-direction:column}
+.mem.featured{background:var(--grad-brand-soft);color:var(--paper);border:0}
+.mem.featured .mem-detail, .mem.featured .mem-inc li{color:rgba(247,245,250,.8)}
+.mem h3{font-size:16px;margin-bottom:6px}
+.mem .mem-price{font-family:var(--display);font-size:34px;letter-spacing:.04em;margin:10px 0 4px}
+.mem .mem-price small{font-size:14px;letter-spacing:.1em}
+.mem-inc{list-style:none;margin:16px 0;display:flex;flex-direction:column;gap:8px}
+.mem-inc li{font-size:14.5px;padding-left:22px;position:relative;color:rgba(34,26,51,.8)}
+.mem-inc li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+.mem-detail{font-size:13px;color:rgba(34,26,51,.62);margin-bottom:18px;flex:1}
+.mem .btn{width:100%;margin-top:auto}
+/* faq */
+.faq-cats{display:flex;gap:10px;flex-wrap:wrap;margin:34px 0 10px}
+details{border-bottom:1px solid var(--line)}
+details summary{list-style:none;cursor:pointer;padding:22px 44px 22px 4px;position:relative;font-weight:700;font-size:16px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";position:absolute;right:8px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:300;color:var(--plum);transition:transform .3s}
+details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+details .faq-a{padding:0 4px 24px;font-size:15px;color:rgba(34,26,51,.78);max-width:68ch}
+.faq-group-title{margin-top:44px}
+/* tabs (home services + faq cats) */
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:34px 0 40px}
+.tab{padding:12px 26px;border-radius:999px;border:1px solid var(--line);background:transparent;font-family:var(--display);font-size:12.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;color:var(--plum);transition:.25s}
+.tab[aria-selected="true"]{background:var(--grad-brand-soft);color:#fff;border-color:transparent}
+.tab:hover{border-color:var(--plum)}
+.panel{display:none}
+.panel.active{display:block;animation:pageIn .5s ease}
+/* misc */
+.trust{background:var(--paper-2);border-bottom:1px solid var(--line)}
+.trust-inner{max-width:var(--max);margin:0 auto;padding:24px var(--pad);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+.trust-item{display:flex;align-items:center;gap:12px;font-size:13.5px;font-weight:600}
+.hero{background:radial-gradient(1100px 620px at 82% 12%,rgba(101,51,114,.55),transparent 60%),radial-gradient(900px 700px at 8% 100%,rgba(31,63,124,.65),transparent 62%),var(--grad-brand);color:var(--paper);overflow:hidden}
+.hero-inner{max-width:var(--max);margin:0 auto;padding:clamp(70px,10vw,130px) var(--pad);display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.hero .eyebrow{color:var(--lilac)}
+.hero h1{font-size:clamp(30px,4.6vw,54px);margin-bottom:24px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lede{font-size:clamp(16.5px,1.6vw,19px);color:rgba(247,245,250,.85);max-width:52ch;font-weight:300;margin-bottom:36px}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:40px}
+.hero-proof{display:flex;gap:26px;flex-wrap:wrap;font-size:12.5px;color:var(--lilac);letter-spacing:.08em;text-transform:uppercase;font-family:var(--display)}
+.hero-proof li{list-style:none;display:flex;align-items:center;gap:9px}
+.hero-proof .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex:none}
+.breath-wrap{display:flex;align-items:center;justify-content:center;min-height:320px}
+.breath{width:min(300px,66vw);aspect-ratio:1;border-radius:50%;border:1px solid rgba(203,185,221,.5);display:flex;align-items:center;justify-content:center;position:relative;animation:breathe 9s ease-in-out infinite}
+.breath::before,.breath::after{content:"";position:absolute;inset:-11%;border-radius:50%;border:1px solid rgba(203,185,221,.22);animation:breathe 9s ease-in-out infinite;animation-delay:.4s}
+.breath::after{inset:-23%;border-color:rgba(203,185,221,.1);animation-delay:.8s}
+.breath-core{width:58%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 38% 32%,rgba(217,162,74,.4),rgba(101,51,114,.55) 55%,rgba(14,33,54,.5));box-shadow:0 0 90px rgba(217,162,74,.18),inset 0 0 50px rgba(14,33,54,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;color:var(--paper)}
+.breath-core .b-word{font-family:var(--display);font-size:17px;letter-spacing:.34em;text-transform:uppercase;font-weight:300}
+.breath-core .b-sub{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--lilac);font-family:var(--display)}
+@keyframes breathe{0%,100%{transform:scale(.94)}44%{transform:scale(1.04)}56%{transform:scale(1.04)}}
+@media (prefers-reduced-motion:reduce){.breath,.breath::before,.breath::after{animation:none}*{scroll-behavior:auto!important;transition:none!important}}
+.reviews-bg{background:var(--paper-2)}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:44px}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;display:flex;flex-direction:column;gap:16px}
+.stars{color:var(--gold);letter-spacing:3px;font-size:15px}
+.review p{font-size:15px;line-height:1.7;color:rgba(34,26,51,.82)}
+.review cite{font-style:normal;font-size:13.5px;font-weight:800}
+.review cite span{display:block;font-weight:400;color:var(--plum);font-size:12.5px;margin-top:2px}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:40px;align-items:start}
+.visit-item{padding:22px 0;border-bottom:1px solid var(--line)}
+.visit-item:first-child{padding-top:0}
+.visit-item h3{font-size:14.5px;margin-bottom:8px}
+.visit-item p{font-size:15px;color:rgba(34,26,51,.74)}
+.visit-item a{color:var(--plum);font-weight:700;text-decoration:none}
+.final{background:radial-gradient(800px 420px at 50% 0%,rgba(101,51,114,.5),transparent 70%),var(--grad-brand);color:var(--paper);text-align:center}
+.final h2{font-size:clamp(26px,4vw,44px);margin-bottom:20px}
+.final p{color:rgba(247,245,250,.78);max-width:48ch;margin:0 auto 36px;font-weight:300}
+footer{background:var(--midnight);color:rgba(247,245,250,.72)}
+.foot-inner{max-width:var(--max);margin:0 auto;padding:56px var(--pad) 30px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:44px;font-size:14px}
+.foot-inner h4{font-family:var(--display);color:#fff;font-size:12px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;margin-bottom:16px}
+.foot-inner a{display:block;text-decoration:none;padding:5px 0}
+.foot-inner a:hover{color:var(--gold)}
+.foot-logo{font-family:var(--display);font-size:25px;letter-spacing:.14em;color:#fff;margin-bottom:14px}
+.foot-logo span{color:var(--gold)}
+.foot-bottom{max-width:var(--max);margin:0 auto;padding:22px var(--pad) 34px;border-top:1px solid var(--line-light);font-size:12.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:rgba(247,245,250,.5)}
+/* contact form */
+.form{display:grid;gap:18px;max-width:560px}
+.form label{font-family:var(--display);font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--plum);display:block;margin-bottom:8px}
+.form input,.form textarea,.form select{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:#fff;font-family:var(--body);font-size:15px;color:var(--ink)}
+.form textarea{min-height:130px;resize:vertical}
+.note{font-size:13.5px;color:rgba(34,26,51,.6);background:var(--paper-2);border-left:3px solid var(--gold);padding:14px 18px;border-radius:0 10px 10px 0;margin-top:26px}
+.press-list{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.press{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;text-decoration:none;transition:.3s}
+.press:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(34,26,51,.12)}
+.press .p-src{font-family:var(--display);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:10px}
+.press h3{font-size:16px;text-transform:none;letter-spacing:.02em;font-family:var(--body);font-weight:800;line-height:1.4}
+.press p{font-size:14px;color:rgba(34,26,51,.7);margin-top:10px}
+@media (max-width:1020px){
+  .hero-inner{grid-template-columns:1fr;gap:44px}
+  .breath-wrap{min-height:260px;order:-1}
+  .cards,.benefits,.mem-grid,.review-grid{grid-template-columns:1fr 1fr}
+  .band-inner{grid-template-columns:1fr}
+  .band-right{text-align:left}
+  .two-col,.visit-grid,.press-list{grid-template-columns:1fr}
+  .foot-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:780px){
+  nav.links,.nav-phone{display:none}
+  .hamburger{display:block}
+  .cards,.benefits,.mem-grid,.review-grid{grid-template-columns:1fr}
+  .trust-inner{justify-content:flex-start}
+}
+
+.page{display:block}
+</style>
+</head>
+<body>
+<div class="topbar"><strong>FSA &amp; HSA accepted</strong> on eligible therapies · Members save up to 80% off retail</div>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="logo" href="index.html" aria-label="om.life home">om<span>.</span>life</a>
+    <nav class="links" aria-label="Primary">
+      <div class="nav-item">
+        <button aria-haspopup="true">Services <span style="font-size:10px">▾</span></button>
+        <div class="dropdown"><a href="services.html" style="font-weight:800">All Services</a><a href="float-therapy-jersey-city.html">Float Therapy</a><a href="fire-and-ice-jersey-city.html">Fire & Ice</a><a href="infrared-sauna-jersey-city.html">Infrared Sauna</a><a href="massage-therapy-jersey-city.html">Massage Therapy</a><a href="hypno-reiki-jersey-city.html">Hypno-Reiki Therapy</a><a href="fascial-stretch-jersey-city.html">Fascial Stretch Therapy</a><a href="normatec-jersey-city.html">NormaTec Recovery</a><a href="sonic-vibration-jersey-city.html">Sonic Vibration Therapy</a><a href="breathwork-jersey-city.html">Breathwork</a><a href="corporate-wellness-jersey-city.html">Corporate Wellness</a></div>
+      </div>
+      <div class="nav-item"><a href="memberships.html">Memberships</a></div>
+      <div class="nav-item">
+        <button aria-haspopup="true">Plan Your Visit <span style="font-size:10px">▾</span></button>
+        <div class="dropdown">
+          <a href="pricing.html">Pricing</a>
+          <a href="promotions.html">Promotions</a>
+          <a href="gift-cards.html">Gift Cards</a>
+          <a href="hours-location.html">Hours &amp; Location</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button aria-haspopup="true">About <span style="font-size:10px">▾</span></button>
+        <div class="dropdown">
+          <a href="who-we-are.html">Who We Are</a>
+          <a href="in-the-news.html">In the News</a>
+          <a href="wellness-architecture.html">Wellness Architecture</a>
+          <a href="green-commitment.html">Green Commitment</a>
+          <a href="careers.html">Careers</a>
+          <a href="privacy-policy.html">Privacy Policy</a>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+12013338116">201.333.8116</a>
+      <a class="btn btn-gold btn-nav" href="book.html">Book now</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer" onclick="openDrawer()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="d-head">
+    <a class="d-logo" href="index.html" onclick="closeDrawer()">om<span>.</span>life</a>
+    <button class="d-close" onclick="closeDrawer()" aria-label="Close menu"><span class="x">✕</span> Close</button>
+  </div>
+  <nav aria-label="Mobile">
+    <div class="d-item">
+      <button class="d-toggle" aria-expanded="false" onclick="toggleSub(this)">Services <span class="chev">▾</span></button>
+      <div class="d-sub"><a href="services.html" style="font-weight:800;color:#fff">All Services</a><a href="float-therapy-jersey-city.html">Float Therapy</a><a href="fire-and-ice-jersey-city.html">Fire & Ice</a><a href="infrared-sauna-jersey-city.html">Infrared Sauna</a><a href="massage-therapy-jersey-city.html">Massage Therapy</a><a href="hypno-reiki-jersey-city.html">Hypno-Reiki Therapy</a><a href="fascial-stretch-jersey-city.html">Fascial Stretch Therapy</a><a href="normatec-jersey-city.html">NormaTec Recovery</a><a href="sonic-vibration-jersey-city.html">Sonic Vibration Therapy</a><a href="breathwork-jersey-city.html">Breathwork</a><a href="corporate-wellness-jersey-city.html">Corporate Wellness</a></div>
+    </div>
+    <div class="d-item"><a class="d-link" href="memberships.html" onclick="closeDrawer()">Memberships</a></div>
+    <div class="d-item">
+      <button class="d-toggle" aria-expanded="false" onclick="toggleSub(this)">Plan Your Visit <span class="chev">▾</span></button>
+      <div class="d-sub">
+        <a href="pricing.html" onclick="closeDrawer()">Pricing</a>
+        <a href="promotions.html" onclick="closeDrawer()">Promotions</a>
+        <a href="gift-cards.html">Gift Cards</a>
+        <a href="hours-location.html" onclick="closeDrawer()">Hours &amp; Location</a>
+        <a href="faq.html" onclick="closeDrawer()">FAQ</a>
+        <a href="contact.html" onclick="closeDrawer()">Contact Us</a>
+      </div>
+    </div>
+    <div class="d-item">
+      <button class="d-toggle" aria-expanded="false" onclick="toggleSub(this)">About <span class="chev">▾</span></button>
+      <div class="d-sub">
+        <a href="who-we-are.html" onclick="closeDrawer()">Who We Are</a>
+        <a href="in-the-news.html" onclick="closeDrawer()">In the News</a>
+        <a href="wellness-architecture.html" onclick="closeDrawer()">Wellness Architecture</a>
+        <a href="green-commitment.html" onclick="closeDrawer()">Green Commitment</a>
+        <a href="careers.html" onclick="closeDrawer()">Careers</a>
+      </div>
+    </div>
+  </nav>
+  <div class="d-contact">
+    <a href="tel:+12013338116">201.333.8116</a>
+    <a href="mailto:info@om.life">info@om.life</a>
+    <span>18 Park View Ave, Suite 2A, Jersey City, NJ 07302</span>
+  </div>
+  <div class="d-book"><a class="btn btn-gold" style="width:100%" href="book.html">Book now</a></div>
+  <div class="d-social">
+    <a href="https://www.instagram.com/omlifewellness/">Instagram</a>
+    <a href="http://www.facebook.com/omlifewellness">Facebook</a>
+    <a href="https://www.yelp.com/biz/om-life-wellness-spa-jersey-city">Yelp</a>
+  </div>
+</div>
+<main class="page active">
+
+  <div class="page-hero"><div class="wrap">
+    <p class="crumb"><a href="index.html">Home</a> / Services</p>
+    <p class="eyebrow">Our Services</p>
+    <h1>Every path back to calm, under one roof</h1>
+    <p class="lede">Ten modern recovery and holistic therapies in Jersey City — from zero-gravity floating to contrast therapy, bodywork, and breath. Start anywhere. They all lead the same direction.</p>
+  </div></div>
+  <div class="section"><div class="wrap"><div class="cards" style="grid-template-columns:repeat(3,1fr)"><a class="card" href="float-therapy-jersey-city.html"><div class="card-img "><span class="ph">Photo · float therapy</span></div><div class="card-body"><h3>Float Therapy</h3><p>Sixty weightless minutes in a zero-gravity Epsom salt tank. The fastest off-switch we know of for a racing mind.</p><span class="card-link">Learn more →</span></div></a><a class="card" href="fire-and-ice-jersey-city.html"><div class="card-img v2"><span class="ph">Photo · fire & ice</span></div><div class="card-body"><h3>Fire & Ice</h3><p>Private suite pairing infrared sauna with a cold plunge. Contrast therapy that leaves you clear-headed for hours.</p><span class="card-link">Learn more →</span></div></a><a class="card" href="infrared-sauna-jersey-city.html"><div class="card-img v3"><span class="ph">Photo · infrared sauna</span></div><div class="card-body"><h3>Infrared Sauna</h3><p>Full-spectrum infrared heat in a private room. Sweat out the week, ease sore muscles, sleep better tonight.</p><span class="card-link">Learn more →</span></div></a><a class="card" href="massage-therapy-jersey-city.html"><div class="card-img "><span class="ph">Photo · massage therapy</span></div><div class="card-body"><h3>Massage Therapy</h3><p>Swedish massage with anti-inflammatory oils, tailored to where your body holds its tension.</p><span class="card-link">Learn more →</span></div></a><a class="card" href="hypno-reiki-jersey-city.html"><div class="card-img v2"><span class="ph">Photo · hypno-reiki therapy</span></div><div class="card-body"><h3>Hypno-Reiki Therapy</h3><p>Clinical hypnotherapy paired with reiki — a deeply restorative session for stress, sleep, and stuck patterns.</p><span class="card-link">Learn more →</span></div></a><a class="card" href="fascial-stretch-jersey-city.html"><div class="card-img v3"><span class="ph">Photo · fascial stretch therapy</span></div><div class="card-body"><h3>Fascial Stretch Therapy</h3><p>Assisted stretching that restores range of motion you forgot you had. Desk bodies, this one's for you.</p><span class="card-link">Learn more →</span></div></a><a class="card" href="normatec-jersey-city.html"><div class="card-img "><span class="ph">Photo · normatec recovery</span></div><div class="card-body"><h3>NormaTec Recovery</h3><p>Dynamic compression for legs and hips. A favorite of runners, lifters, and anyone who stands or commutes all day.</p><span class="card-link">Learn more →</span></div></a><a class="card" href="sonic-vibration-jersey-city.html"><div class="card-img v2"><span class="ph">Photo · sonic vibration therapy</span></div><div class="card-body"><h3>Sonic Vibration Therapy</h3><p>Low-frequency sound moves through the body while you lie still. Like a massage for your nervous system.</p><span class="card-link">Learn more →</span></div></a><a class="card" href="breathwork-jersey-city.html"><div class="card-img v3"><span class="ph">Photo · breathwork</span></div><div class="card-body"><h3>Breathwork</h3><p>Structured breathing cycles that downshift your stress response in a single session. No experience needed.</p><span class="card-link">Learn more →</span></div></a><a class="card" href="corporate-wellness-jersey-city.html"><div class="card-img "><span class="ph">Photo · corporate wellness</span></div><div class="card-body"><h3>Corporate Wellness</h3><p>Bring the reset to your team — private bookings and wellness programs for companies across the NYC metro.</p><span class="card-link">Learn more →</span></div></a></div></div></div>
+  <div class="band"><div class="band-inner">
+    <div><p class="eyebrow">Not sure where to start?</p><h2>Tell us how you feel. We'll match the therapy.</h2><p>Call or message us and our team will recommend the right first session for your body, schedule, and goals.</p></div>
+    <div class="band-right"><a class="btn btn-gold" href="contact.html">Talk to us</a></div>
+  </div></div>
+</main>
+<footer>
+  <div class="foot-inner">
+    <div>
+      <div class="foot-logo">om<span>.</span>life</div>
+      <p>Jersey City's modern recovery spa — where ancient knowledge meets modern technology.</p>
+      <p style="margin-top:16px">18 Park View Ave, Suite 2A<br>Jersey City, NJ 07302<br><a href="tel:+12013338116" style="display:inline;padding:0">201.333.8116</a> · <a href="mailto:info@om.life" style="display:inline;padding:0">info@om.life</a></p>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <a href="float-therapy-jersey-city.html">Float Therapy</a>
+      <a href="fire-and-ice-jersey-city.html">Fire &amp; Ice</a>
+      <a href="infrared-sauna-jersey-city.html">Infrared Sauna</a>
+      <a href="massage-therapy-jersey-city.html">Massage Therapy</a>
+      <a href="services.html">All services</a>
+    </div>
+    <div>
+      <h4>Plan Your Visit</h4>
+      <a href="pricing.html">Pricing</a>
+      <a href="memberships.html">Memberships</a>
+      <a href="gift-cards.html">Gift Cards</a>
+      <a href="promotions.html">Promotions</a>
+      <a href="hours-location.html">Hours &amp; Location</a>
+      <a href="faq.html">FAQ</a>
+    </div>
+    <div>
+      <h4>About</h4>
+      <a href="who-we-are.html">Who We Are</a>
+      <a href="in-the-news.html">In the News</a>
+      <a href="wellness-architecture.html">Wellness Architecture</a>
+      <a href="green-commitment.html">Green Commitment</a>
+      <a href="careers.html">Careers</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 om.life, LLC. All rights reserved.</span>
+    <span>Mon, Wed–Fri 10:30–7:30 · Sat–Sun 9:30–6:30 · Closed Tue</span>
+  </div>
+</footer>
+<script>
+function openDrawer(){var d=document.getElementById('drawer');d.classList.add('open');d.setAttribute('aria-hidden','false');document.getElementById('hamburger').setAttribute('aria-expanded','true');document.body.classList.add('drawer-open');}
+function closeDrawer(){var d=document.getElementById('drawer');d.classList.remove('open');d.setAttribute('aria-hidden','true');document.getElementById('hamburger').setAttribute('aria-expanded','false');document.body.classList.remove('drawer-open');}
+function toggleSub(btn){var item=btn.closest('.d-item');var ex=item.classList.toggle('expanded');btn.setAttribute('aria-expanded',ex);}
+function setTab(btn){document.querySelectorAll('.tab[data-panel]').forEach(function(t){t.setAttribute('aria-selected','false')});btn.setAttribute('aria-selected','true');document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('active')});document.getElementById(btn.dataset.panel).classList.add('active');}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDrawer();});
+</script>
+</body>
+</html>

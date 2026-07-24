@@ -14,29 +14,29 @@ export default function Footer() {
         </div>
         <div>
           <h4>Services</h4>
-          <Link href="#">Float Therapy</Link>
-          <Link href="#">Fire &amp; Ice</Link>
-          <Link href="#">Infrared Sauna</Link>
-          <Link href="#">Massage Therapy</Link>
-          <Link href="#">The Light System</Link>
-          <Link href="#">All services</Link>
+          <Link href="/float-therapy-jersey-city">Float Therapy</Link>
+          <Link href="/fire-and-ice-jersey-city">Fire &amp; Ice</Link>
+          <Link href="/infrared-sauna-jersey-city">Infrared Sauna</Link>
+          <Link href="/massage-therapy-jersey-city">Massage Therapy</Link>
+          <Link href="/hypno-reiki-jersey-city">Hypno-Reiki Therapy</Link>
+          <Link href="/services">All services</Link>
         </div>
         <div>
           <h4>Plan Your Visit</h4>
-          <Link href="#">Pricing</Link>
-          <Link href="#">Memberships</Link>
-          <Link href="#">Gift Cards</Link>
-          <Link href="#">Promotions</Link>
-          <Link href="#">Hours &amp; Location</Link>
-          <Link href="#">FAQ</Link>
+          <Link href="/pricing">Pricing</Link>
+          <Link href="/memberships">Memberships</Link>
+          <Link href="/gift-cards">Gift Cards</Link>
+          <Link href="/promotions">Promotions</Link>
+          <Link href="/hours-location">Hours &amp; Location</Link>
+          <Link href="/faq">FAQ</Link>
         </div>
         <div>
           <h4>About</h4>
-          <Link href="#">Our Story</Link>
-          <Link href="#">Wellness Journal</Link>
-          <Link href="#">Corporate Wellness</Link>
-          <Link href="#">Careers</Link>
-          <Link href="#">Privacy Policy</Link>
+          <Link href="/who-we-are">Who We Are</Link>
+          <Link href="/in-the-news">In the News</Link>
+          <Link href="/corporate-wellness-jersey-city">Corporate Wellness</Link>
+          <Link href="/careers">Careers</Link>
+          <Link href="/privacy-policy">Privacy Policy</Link>
         </div>
       </div>
       <div className="foot-bottom">
