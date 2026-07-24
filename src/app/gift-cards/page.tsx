@@ -12,7 +12,7 @@ export default function GiftCardsPage() {
       <div>
   <main className="page active">
     <div className="page-hero"><div className="wrap">
-        <p className="crumb"><a href="index.html">Home</a> / Plan Your Visit / Gift Cards</p>
+        <p className="crumb"><a href="/">Home</a> / Plan Your Visit / Gift Cards</p>
         <p className="eyebrow">Gift Cards</p>
         <h1>Give someone an hour of true quiet</h1>
         <p className="lede">The rarest gift in the NYC metro: genuine, uninterrupted calm. Digital gift cards are delivered instantly and never expire.</p>
@@ -24,21 +24,21 @@ export default function GiftCardsPage() {
             <div className="mem-price">$114</div>
             <ul className="mem-inc"><li>One 60-minute float session</li><li>The perfect introduction to om.life</li></ul>
             <p className="mem-detail">For the friend who "can never switch off."</p>
-            <a className="btn btn-gold" href="book.html">Gift this</a>
+            <a className="btn btn-gold" href="https://omlife.floathelm.com/store" target="_blank" rel="noopener noreferrer">Gift this</a>
           </div>
           <div className="mem featured">
             <h3 style={{color: '#fff'}}>Couples Escape</h3>
             <div className="mem-price" style={{color: 'var(--gold)'}}>$269</div>
             <ul className="mem-inc"><li>30-minute infrared sauna for two</li><li>Two 60-minute float sessions</li></ul>
             <p className="mem-detail">Anniversaries, weddings, or a very good apology.</p>
-            <a className="btn btn-gold" href="book.html">Gift this</a>
+            <a className="btn btn-gold" href="https://omlife.floathelm.com/store" target="_blank" rel="noopener noreferrer">Gift this</a>
           </div>
           <div className="mem">
             <h3>Choose an Amount</h3>
             <div className="mem-price">$50+</div>
             <ul className="mem-inc"><li>Any value, usable on any service</li><li>Delivered by email, instantly or scheduled</li></ul>
             <p className="mem-detail">Let them pick their own path to calm.</p>
-            <a className="btn btn-gold" href="book.html">Gift this</a>
+            <a className="btn btn-gold" href="https://omlife.floathelm.com/store" target="_blank" rel="noopener noreferrer">Gift this</a>
           </div>
         </div>
         <p className="note">Prototype only. In production this page connects to FloatHelm gift card checkout, keeping the purchase on-site and fully branded.</p>
@@ -53,29 +53,29 @@ export default function GiftCardsPage() {
       </div>
       <div>
         <h4>Services</h4>
-        <a href="float-therapy-jersey-city.html">Float Therapy</a>
-        <a href="fire-and-ice-jersey-city.html">Fire &amp; Ice</a>
-        <a href="infrared-sauna-jersey-city.html">Infrared Sauna</a>
-        <a href="massage-therapy-jersey-city.html">Massage Therapy</a>
-        <a href="services.html">All services</a>
+        <a href="/float-therapy-jersey-city">Float Therapy</a>
+        <a href="/fire-and-ice-jersey-city">Fire &amp; Ice</a>
+        <a href="/infrared-sauna-jersey-city">Infrared Sauna</a>
+        <a href="/massage-therapy-jersey-city">Massage Therapy</a>
+        <a href="/services">All services</a>
       </div>
       <div>
         <h4>Plan Your Visit</h4>
-        <a href="pricing.html">Pricing</a>
-        <a href="memberships.html">Memberships</a>
-        <a href="gift-cards.html">Gift Cards</a>
-        <a href="promotions.html">Promotions</a>
-        <a href="hours-location.html">Hours &amp; Location</a>
-        <a href="faq.html">FAQ</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/memberships">Memberships</a>
+        <a href="/gift-cards">Gift Cards</a>
+        <a href="/promotions">Promotions</a>
+        <a href="/hours-location">Hours &amp; Location</a>
+        <a href="/faq">FAQ</a>
       </div>
       <div>
         <h4>About</h4>
-        <a href="who-we-are.html">Who We Are</a>
-        <a href="in-the-news.html">In the News</a>
-        <a href="wellness-architecture.html">Wellness Architecture</a>
-        <a href="green-commitment.html">Green Commitment</a>
-        <a href="careers.html">Careers</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="/who-we-are">Who We Are</a>
+        <a href="/in-the-news">In the News</a>
+        <a href="/wellness-architecture">Wellness Architecture</a>
+        <a href="/green-commitment">Green Commitment</a>
+        <a href="/careers">Careers</a>
+        <a href="/privacy-policy">Privacy Policy</a>
       </div>
     </div>
     <div className="foot-bottom">

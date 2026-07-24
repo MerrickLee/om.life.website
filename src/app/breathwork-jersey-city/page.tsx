@@ -12,13 +12,13 @@ export default function BreathworkJerseyCityPage() {
       <div>
   <main className="page active">
     <div className="page-hero"><div className="wrap">
-        <p className="crumb"><a href="index.html">Home</a> / <a href="services.html">Services</a> / Breathwork</p>
+        <p className="crumb"><a href="/">Home</a> / <a href="/services">Services</a> / Breathwork</p>
         <p className="eyebrow">Guided breathing journeys · Jersey City, NJ</p>
         <h1>Breathwork</h1>
         <p className="lede">An 80-minute psychedelic breathwork journey — active circular breathing enhanced by music and sound healing, connecting mind, body, and spirit.</p>
         <div style={{display: 'flex', gap: 14, flexWrap: 'wrap', marginTop: 28}}>
-          <a className="btn btn-gold" href="book.html">Book breathwork</a>
-          <a className="btn btn-ghost" href="pricing.html">See pricing</a>
+          <a className="btn btn-gold" href="https://omlife.floathelm.com/store" target="_blank" rel="noopener noreferrer">Book breathwork</a>
+          <a className="btn btn-ghost" href="/pricing">See pricing</a>
         </div>
       </div></div>
     <div className="section"><div className="wrap">
@@ -29,7 +29,7 @@ export default function BreathworkJerseyCityPage() {
             <div style={{background: '#fff', border: '1px solid var(--line)', borderRadius: 'var(--radius)', padding: 26}}>
               <h3 style={{fontSize: 14, marginBottom: 14}}>Session pricing</h3>
               <div className="price-row" style={{padding: '12px 0'}}><span className="p-name" style={{fontWeight: 600, fontSize: '14.5px'}}>Psychedelic breathwork journey · 80 min</span><span className="p-amt" style={{fontSize: 15}}>$191</span></div>
-              <a className="btn btn-gold" style={{width: '100%', marginTop: 18}} href="book.html">Book now</a>
+              <a className="btn btn-gold" style={{width: '100%', marginTop: 18}} href="https://omlife.floathelm.com/store" target="_blank" rel="noopener noreferrer">Book now</a>
             </div>
           </div>
         </div>
@@ -38,7 +38,7 @@ export default function BreathworkJerseyCityPage() {
     <div className="section reviews-bg" style={{paddingTop: 'clamp(40px,6vw,64px)', paddingBottom: 'clamp(40px,6vw,64px)'}}><div className="wrap">
         <p className="eyebrow">Keep exploring</p>
         <h2 style={{fontSize: 'clamp(20px,2.6vw,28px)'}}>Guests also book</h2>
-        <div className="cards" style={{marginTop: 34}}><a className="card" href="corporate-wellness-jersey-city.html"><div className="card-img "><span className="ph">Photo · corporate wellness</span></div><div className="card-body"><h3>Corporate Wellness</h3><p>Bring the reset to your team — private bookings and wellness programs for companies across the NYC metro.</p><span className="card-link">Learn more →</span></div></a><a className="card" href="float-therapy-jersey-city.html"><div className="card-img "><span className="ph">Photo · float therapy</span></div><div className="card-body"><h3>Float Therapy</h3><p>Sixty weightless minutes in a zero-gravity Epsom salt tank. The fastest off-switch we know of for a racing mind.</p><span className="card-link">Learn more →</span></div></a><a className="card" href="fire-and-ice-jersey-city.html"><div className="card-img v2"><span className="ph">Photo · fire &amp; ice</span></div><div className="card-body"><h3>Fire &amp; Ice</h3><p>Private suite pairing infrared sauna with a cold plunge. Contrast therapy that leaves you clear-headed for hours.</p><span className="card-link">Learn more →</span></div></a></div>
+        <div className="cards" style={{marginTop: 34}}><a className="card" href="/corporate-wellness-jersey-city"><div className="card-img "><span className="ph">Photo · corporate wellness</span></div><div className="card-body"><h3>Corporate Wellness</h3><p>Bring the reset to your team — private bookings and wellness programs for companies across the NYC metro.</p><span className="card-link">Learn more →</span></div></a><a className="card" href="/float-therapy-jersey-city"><div className="card-img "><span className="ph">Photo · float therapy</span></div><div className="card-body"><h3>Float Therapy</h3><p>Sixty weightless minutes in a zero-gravity Epsom salt tank. The fastest off-switch we know of for a racing mind.</p><span className="card-link">Learn more →</span></div></a><a className="card" href="/fire-and-ice-jersey-city"><div className="card-img v2"><span className="ph">Photo · fire &amp; ice</span></div><div className="card-body"><h3>Fire &amp; Ice</h3><p>Private suite pairing infrared sauna with a cold plunge. Contrast therapy that leaves you clear-headed for hours.</p><span className="card-link">Learn more →</span></div></a></div>
       </div></div>
   </main>
   <footer>
@@ -50,29 +50,29 @@ export default function BreathworkJerseyCityPage() {
       </div>
       <div>
         <h4>Services</h4>
-        <a href="float-therapy-jersey-city.html">Float Therapy</a>
-        <a href="fire-and-ice-jersey-city.html">Fire &amp; Ice</a>
-        <a href="infrared-sauna-jersey-city.html">Infrared Sauna</a>
-        <a href="massage-therapy-jersey-city.html">Massage Therapy</a>
-        <a href="services.html">All services</a>
+        <a href="/float-therapy-jersey-city">Float Therapy</a>
+        <a href="/fire-and-ice-jersey-city">Fire &amp; Ice</a>
+        <a href="/infrared-sauna-jersey-city">Infrared Sauna</a>
+        <a href="/massage-therapy-jersey-city">Massage Therapy</a>
+        <a href="/services">All services</a>
       </div>
       <div>
         <h4>Plan Your Visit</h4>
-        <a href="pricing.html">Pricing</a>
-        <a href="memberships.html">Memberships</a>
-        <a href="gift-cards.html">Gift Cards</a>
-        <a href="promotions.html">Promotions</a>
-        <a href="hours-location.html">Hours &amp; Location</a>
-        <a href="faq.html">FAQ</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/memberships">Memberships</a>
+        <a href="/gift-cards">Gift Cards</a>
+        <a href="/promotions">Promotions</a>
+        <a href="/hours-location">Hours &amp; Location</a>
+        <a href="/faq">FAQ</a>
       </div>
       <div>
         <h4>About</h4>
-        <a href="who-we-are.html">Who We Are</a>
-        <a href="in-the-news.html">In the News</a>
-        <a href="wellness-architecture.html">Wellness Architecture</a>
-        <a href="green-commitment.html">Green Commitment</a>
-        <a href="careers.html">Careers</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="/who-we-are">Who We Are</a>
+        <a href="/in-the-news">In the News</a>
+        <a href="/wellness-architecture">Wellness Architecture</a>
+        <a href="/green-commitment">Green Commitment</a>
+        <a href="/careers">Careers</a>
+        <a href="/privacy-policy">Privacy Policy</a>
       </div>
     </div>
     <div className="foot-bottom">
