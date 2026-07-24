@@ -7,7 +7,7 @@ export default function Hero() {
           <h1>Reset your nervous system. <em>Reclaim your calm.</em></h1>
           <p className="lede">Float therapy, infrared sauna, cold plunge, massage and breathwork — engineered for people whose days never slow down. Ten minutes from the PATH. A world away from your inbox.</p>
           <div className="hero-ctas">
-            <a className="btn btn-gold" href="https://omlife.floathelm.com/store" target="_blank" rel="noopener noreferrer">Book your reset</a>
+            <a className="btn btn-gold" href="https://omlife.floathelm.com/store" target="_blank" rel="noopener noreferrer">Book Appointment</a>
             <a className="btn btn-ghost" href="#services">Explore services</a>
           </div>
           <ul className="hero-proof">
