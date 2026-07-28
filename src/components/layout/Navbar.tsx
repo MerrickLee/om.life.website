@@ -69,7 +69,7 @@ export default function Navbar() {
           </nav>
           <div className="nav-cta">
             <a className="nav-phone" href="tel:+12013338116">201.333.8116</a>
-            <Link className="btn btn-gold btn-nav" href="/book">Book now</Link>
+            <a className="btn btn-gold btn-nav" href="https://omlife.floathelm.com/booking" target="_blank" rel="noopener noreferrer">Book now</a>
             <button className="hamburger" aria-label="Open menu" aria-expanded={drawerOpen} onClick={toggleDrawer}>
               <span></span><span></span><span></span>
             </button>
@@ -128,7 +128,7 @@ export default function Navbar() {
           <a href="mailto:info@om.life">info@om.life</a>
           <span>18 Park View Ave, Suite 2A, Jersey City, NJ 07302</span>
         </div>
-        <div className="d-book"><Link className="btn btn-gold" style={{ width: '100%' }} href="/book" onClick={toggleDrawer}>Book now</Link></div>
+        <div className="d-book"><a className="btn btn-gold" style={{ width: '100%' }} href="https://omlife.floathelm.com/booking" target="_blank" rel="noopener noreferrer" onClick={toggleDrawer}>Book now</a></div>
         <div className="d-social">
           <a href="https://www.instagram.com/omlifewellness/" target="_blank" rel="noopener noreferrer">Instagram</a>
           <a href="http://www.facebook.com/omlifewellness" target="_blank" rel="noopener noreferrer">Facebook</a>
